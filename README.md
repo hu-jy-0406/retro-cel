@@ -1,8 +1,8 @@
 # retro-cel
 
-![A coastal city skyline at sunset with a classic sports coupe on the highway](assets/hero.jpg)
+![A young woman leaning on a balcony railing above a harbor town in the afternoon](assets/hero.jpg)
 
-**A [Codex](https://github.com/openai/codex) skill that draws in a late-1980s Japanese illustration look, from a one-line prompt or from your own photo.**
+**A [Codex](https://github.com/openai/codex) skill that turns your photos into late-1980s Japanese illustration, keeping the people, the framing and the weather. It can also draw from a one-line prompt.**
 
 The look has four parts:
 - thin ink lines;
@@ -24,21 +24,6 @@ So it borrows from these styles rather than reproducing any one of them.
 
 No reference images are needed: the whole look comes from the skill's text.
 
-## Text to image
-
-![Five images generated from one-line prompts](assets/generate.jpg)
-
-Each image comes from a one-line prompt; the skill picks the lighting, palette and composition.
-
-- **Top row:**
-  - *A young woman waiting at a seaside bus stop at dusk.*
-  - *A monorail gliding past glass towers above a harbor.*
-  - *A rainy backstreet in Tokyo at night with a convenience store and a parked scooter.*
-- **Bottom row:**
-  - *A quiet mountain lake with a small wooden cabin and a pier.*
-  - *An old man feeding pigeons in a city plaza.*
-- **Banner:** *A coastal city skyline at sunset with a classic sports coupe on the highway.*
-
 ## Photo restyle
 
 In each pair, the photo is on the left and the retro-cel version on the right.
@@ -48,9 +33,32 @@ The skill keeps:
 - each person's age, expression, skin depth, wrinkles and freckles;
 - the weather and the time of day.
 
-![Portrait photos and their retro-cel versions](assets/restyle-portraits.jpg)
+### Scenes
 
-![Scene photos and their retro-cel versions: a night skyline, a rainy street, a snowy village](assets/restyle-scenes.jpg)
+![Scene photos and their retro-cel versions: Victoria Harbour at night, a snowy village, a tower with a plane overhead, a Tokyo alley, a Sapporo tram, a lighthouse, a desert road, palm trees, a beach at sunset and Big Ben in the rain](assets/restyle-scenes.jpg)
+
+### People
+
+![Portrait photos and their retro-cel versions, from close-up faces to full figures](assets/restyle-people.jpg)
+
+## Text to image
+
+![Fifteen images generated from one-line prompts](assets/generate.jpg)
+
+Each image comes from a one-line prompt; the skill picks the lighting, palette and composition.
+
+<details>
+<summary>The prompts, row by row</summary>
+
+1. *A woman reading in a window seat of a café overlooking the sea in the morning.* / *A quiet residential street on a summer afternoon with vending machines, utility poles and a cyclist.* / *A close-up portrait of a young man with headphones looking out of a train window.*
+2. *A young woman on a high-rise balcony at night with a soda can, the city lights below her. Vertical 2:3 frame.* / *A rainy backstreet in Tokyo at night with a convenience store and a parked scooter.* / *An old man feeding pigeons in a city plaza.*
+3. *A red convertible parked at a seaside gas station at sunset.* / *A steep stone staircase street in a hillside harbor town, laundry hanging between the houses, the harbor at the bottom. Vertical 2:3 frame.* / *A late-night ramen stall under an elevated railway, steam rising, one customer on a stool.*
+4. *A high-rise apartment window at blue hour, a cat sitting on the sill, the city outside. Square 1:1 frame.* / *A young woman waiting at a seaside bus stop at dusk.* / *A night highway curving between glass towers, seen from a rooftop.*
+5. *A coastal city skyline at sunset with a classic sports coupe on the highway.* / *A young woman in a summer dress leaning on a balcony railing above a harbor town in the afternoon.* / *A poolside table with a cassette player, sunglasses and a glass of iced soda in the afternoon sun. Square 1:1 frame.*
+
+The banner uses the same prompt as the middle image of row 5.
+
+</details>
 
 ## Install
 
@@ -124,17 +132,40 @@ The skill text was refined over 16 rounds.
 - An LLM art director scored every image for style, aesthetics and faithfulness to the photo.
 - The skill was then revised.
 
-Every image on this page comes from the final round, unretouched.
+All restyles on this page were made with the released version. So were most of the text-to-image examples. The exceptions are three images from earlier versions:
+- the bus stop in row 4;
+- the coupe in row 5;
+- the balcony in row 5.
+
+None of the images is retouched.
 
 ## Credits
 
-All source photos are from Wikimedia Commons and released under CC0:
-- [Face portrait](https://commons.wikimedia.org/wiki/File:Face_portrait_(Unsplash).jpg) and [Xavier](https://commons.wikimedia.org/wiki/File:Xavier_(Unsplash).jpg), by William Stitt
-- [Happy blue collar worker](https://commons.wikimedia.org/wiki/File:Happy_blue_collar_worker_(Unsplash).jpg), by David Siglin
-- [Fishmonger smiling, Maracaibo street market](https://commons.wikimedia.org/wiki/File:Fishmonger_smiling,_Maracaibo_street_market,_Venezuela.jpg) and [Victoria Harbour skyscrapers](https://commons.wikimedia.org/wiki/File:Victoria_Harbour_skyscrapers.jpg), by Wilfredor
-- [Bearded man smoking pipe](https://commons.wikimedia.org/wiki/File:Bearded_man_smoking_pipe-3013924.jpg), by ThuyHaBich
-- [Big Ben in the Rain](https://commons.wikimedia.org/wiki/File:Big_Ben_in_the_Rain_(Unsplash).jpg), by Heidi Sandstrom
+All source photos are from Wikimedia Commons and released under CC0.
+
+Scenes:
+- [Victoria Harbour skyscrapers](https://commons.wikimedia.org/wiki/File:Victoria_Harbour_skyscrapers.jpg), by Wilfredor
 - [Snow-covered Village des Eucherts](https://commons.wikimedia.org/wiki/File:View_of_snow-covered_Village_des_Eucherts,_La_Rosi%C3%A8re,_2024.jpg), by DimiTalen
+- [Tokyo, Japan (tower and plane)](https://commons.wikimedia.org/wiki/File:Tokyo,_Japan_(Unsplash_KxCJXXGsv9I).jpg), by Sorasak
+- [Tokyo, Japan (alley)](https://commons.wikimedia.org/wiki/File:Tokyo,_Japan_(Unsplash_K3eEMaekQGY).jpg), by Charles Deluvio
+- [Sapporo City Tram TypeA820](https://commons.wikimedia.org/wiki/File:Sapporo_City_Tram_TypeA820_A821%2BA822.jpg), by Akoihsin
+- [Portland Head Lighthouse in October](https://commons.wikimedia.org/wiki/File:Portland_Head_Lighthouse_in_October.jpeg), by JaqNotJill
+- [Palm Springs Tramway](https://commons.wikimedia.org/wiki/File:Palm_Springs_Tramway_(Unsplash).jpg), by Jeremy Gallman
+- [Palm trees 1](https://commons.wikimedia.org/wiki/File:Palm_trees_1_(Unsplash).jpg), by Purple11
+- [Sunset, Lone Ranch Beach, Oregon](https://commons.wikimedia.org/wiki/File:Sunset,_Lone_Ranch_Beach,_Oregon.jpg), by Bonnie Moreland
+- [Big Ben in the Rain](https://commons.wikimedia.org/wiki/File:Big_Ben_in_the_Rain_(Unsplash).jpg), by Heidi Sandstrom
+
+People:
+- [Gray-haired man portrait](https://commons.wikimedia.org/wiki/File:Gray-haired_man_portrait_(Unsplash).jpg), by Foto Sushi
+- [Drinking Coffee](https://commons.wikimedia.org/wiki/File:Drinking_Coffee_(Unsplash).jpg), by Sung Wang
+- [Man with palm tree](https://commons.wikimedia.org/wiki/File:Man_with_palm_tree_(Unsplash).jpg), by Onur Ozkardes
+- [Mother Nature, Summer](https://commons.wikimedia.org/wiki/File:Mother_Nature,_Summer_(Unsplash).jpg), by Autumn Goodman
+- [Fishmonger smiling, Maracaibo street market](https://commons.wikimedia.org/wiki/File:Fishmonger_smiling,_Maracaibo_street_market,_Venezuela.jpg), by Wilfredor
+- [Woman eating at counter](https://commons.wikimedia.org/wiki/File:Woman_eating_at_counter_(Unsplash).jpg), by Guillaume Bolduc
+- [Woman with umbrella](https://commons.wikimedia.org/wiki/File:Woman_with_umbrella_(Unsplash).jpg), by Nicklas Bajema
+- [Face portrait](https://commons.wikimedia.org/wiki/File:Face_portrait_(Unsplash).jpg), by William Stitt
+- [Experience brings character.](https://commons.wikimedia.org/wiki/File:Experience_brings_character._(Unsplash).jpg), by Alex Harvey
+- [Bearded man smoking pipe](https://commons.wikimedia.org/wiki/File:Bearded_man_smoking_pipe-3013924.jpg) (cropped), by ThuyHaBich
 
 ## License
 
@@ -144,7 +175,7 @@ All source photos are from Wikimedia Commons and released under CC0:
 
 ## 中文简介
 
-retro-cel 是一个 Codex skill，可以用一句话描述生成图片，也可以把你的照片改成同一种风格。画面有四个特点：
+retro-cel 是一个 Codex skill，主要用来把你的照片改成 80 年代末日本插画的样子，保留人物、构图和天气；也可以用一句话描述直接生成图片。画面有四个特点：
 - 细墨线；
 - 平涂硬边的阴影；
 - 褪色但通透的青绿和桃色；

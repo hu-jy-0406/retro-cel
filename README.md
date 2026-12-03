@@ -35,15 +35,15 @@ The skill keeps:
 
 ### Scenes
 
-![Scene photos and their retro-cel versions: Victoria Harbour at night, a snowy village, a tower with a plane overhead, a Tokyo alley, a Sapporo tram, a lighthouse, a desert road, palm trees, a beach at sunset and Big Ben in the rain](assets/restyle-scenes.jpg)
+![Scene photos and their retro-cel versions: Victoria Harbour at night, a snowy village, a tower with a plane overhead, a Tokyo alley, a Sapporo tram, a lighthouse, a desert road, palm trees, a beach at sunset and Big Ben in the rain](assets/restyle-scenes.webp)
 
 ### People
 
-![Portrait photos and their retro-cel versions, from close-up faces to full figures](assets/restyle-people.jpg)
+![Portrait photos and their retro-cel versions, from close-up faces to full figures](assets/restyle-people.webp)
 
 ## Text to image
 
-![Fifteen images generated from one-line prompts](assets/generate.jpg)
+![Fifteen images generated from one-line prompts](assets/generate.webp)
 
 Each image comes from a one-line prompt; the skill picks the lighting, palette and composition.
 
